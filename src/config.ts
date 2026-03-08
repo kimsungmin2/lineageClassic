@@ -9,7 +9,7 @@ export const config = {
   intervalMs: 350,
   diffThreshold: 18,
   changedPixelRatio: 0.06,
-  consecutiveHits: 10,
+  consecutiveHits: 20,
   cooldownMs: 15000,
 
   roi: {
